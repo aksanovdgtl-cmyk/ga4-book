@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you cite this book, please use the preferred citation below."
+title: "Google Analytics 4: полный гайд по настройке в 2027"
+abstract: "A free book in Russian on setting up Google Analytics 4. 295 pages, 25 chapters, 5 appendices."
+authors:
+  - family-names: Aksanov
+    given-names: Marat
+    orcid: "https://orcid.org/0009-0005-1869-2548"
+    website: "https://aksanov.digital"
+version: "1.0"
+date-released: 2026-12-29
+license: CC-BY-ND-4.0
+url: "https://aksanov.digital/books/ga4"
+repository-code: "https://github.com/aksanovdgtl-cmyk/ga4-book"
+keywords:
+  - Google Analytics 4
+  - GA4
+  - Google Tag Manager
+  - web analytics
+  - BigQuery
+  - consent mode
+preferred-citation:
+  type: book
+  title: "Google Analytics 4: полный гайд по настройке в 2027"
+  authors:
+    - family-names: Aksanov
+      given-names: Marat
+      orcid: "https://orcid.org/0009-0005-1869-2548"
+  year: 2026
+  edition: "1.0"
+  languages:
+    - ru
+  publisher:
+    name: "Aksanov.Digital"
+  url: "https://aksanov.digital/books/ga4"
