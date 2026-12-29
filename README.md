@@ -1,5 +1,7 @@
 # Google Analytics 4: полный гайд по настройке в 2027
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25746372.svg)](https://doi.org/10.5281/zenodo.25746372)
+
 ![Обложка книги «Google Analytics 4: полный гайд по настройке в 2027»](cover.png)
 
 Как собрать в GA4 данные, которым можно верить, и найти причину, когда цифры не сходятся. 295 страниц, 25 глав, 158 рисунков, пять приложений и таблицы-шаблоны. Книга бесплатная, скачивание без регистрации и без формы.
@@ -16,6 +18,7 @@ Free PDF and EPUB, no registration. Licensed under [CC BY-ND 4.0](LICENSE). The 
 
 - Страница книги: [aksanov.digital/books/ga4](https://aksanov.digital/books/ga4)
 - PDF, EPUB и архив шаблонов: [последний релиз](https://github.com/aksanovdgtl-cmyk/ga4-book/releases/latest)
+- Zenodo: [doi.org/10.5281/zenodo.25746372](https://doi.org/10.5281/zenodo.25746372) (PDF)
 
 ## Для кого
 
@@ -74,7 +77,7 @@ Free PDF and EPUB, no registration. Licensed under [CC BY-ND 4.0](LICENSE). The 
 
 ## Как цитировать
 
-Аксанов М. Google Analytics 4: полный гайд по настройке в 2027. Версия 1.0. 2026. https://aksanov.digital/books/ga4
+Аксанов М. Google Analytics 4: полный гайд по настройке в 2027. Версия 1.0. Zenodo, 2026. https://doi.org/10.5281/zenodo.25746372
 
 ## Ошибки и предложения
 
